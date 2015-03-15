@@ -8,12 +8,12 @@ E' pratica comune bloccare l'avatar al centro del campo, nella stessa posizione 
 ![Bloccare l'avatar](https://github.com/Ohmnibus/farmville-trainer/blob/master/Farmville%20Trainer/FarmVille%20Trainer/Guida/block.png?raw=true)
 
 ## Exclusions (esclusioni)
-Le esclusioni sono un insieme di caselle sulle quale il programma non andrà agire. Queste caselle possono essere ad esempio occupate da elementi decorativi o dall'avatar. Le esclusioni vengono specificate da coppie di valori separati da virgola rappresentanti la coordinata secondo la larghezza ([Width](#Width)) e l'altezza ([Height](#Height)) dell'area dove agire. Ad esempio se nelle esclusioni viene specificato "1,3" verrà saltata la prima casella della terza riga. E' possibile specificare più di una eccezione separando le varie coppie di valori dal carattere "|", ad esempio "1,3|1,4|2,3|2,4"
+Le esclusioni sono un insieme di caselle sulle quale il programma non andrà agire. Queste caselle possono essere ad esempio occupate da elementi decorativi o dall'avatar. Le esclusioni vengono specificate da coppie di valori separati da virgola rappresentanti la coordinata secondo la larghezza ([Width](#width-larghezza)) e l'altezza ([Height](#height-altezza)) dell'area dove agire. Ad esempio se nelle esclusioni viene specificato "1,3" verrà saltata la prima casella della terza riga. E' possibile specificare più di una eccezione separando le varie coppie di valori dal carattere "|", ad esempio "1,3|1,4|2,3|2,4"
 
 ## Harvest (mietitura)
 Questa operazione marca per la mietitura una casella di terreno occupata da un frutto maturo.
 
-Dopo la mietitura il terreno è pronto per essere dissodato ([Plow](#Plow)).
+Dopo la mietitura il terreno è pronto per essere dissodato ([Plow](#plow-dissodatura)).
 
 ## Height (altezza)
 Rappresenta l'altezza della porzione interessata, ossia la dimensione in termine di caselle secondo l'asse che parte da Nord-Est verso Sud-Ovest.
@@ -24,7 +24,7 @@ Rappresenta l'altezza della porzione interessata, ossia la dimensione in termine
 ## Plow (dissodatura)
 Questa operazione marca per la dissodatura un'area di terreno vuota o un'area di terreno dove è stato raccolto un frutto maturo (fallow land).
 
-Dopo la dissodatura il terreno è pronto per essere seminato ([Seed](#Seed)).
+Dopo la dissodatura il terreno è pronto per essere seminato ([Seed](#seed-semina)).
 
 ## Schermo Intero
 La modalità Schermo Intero permette di visualizzare [FarmVille](../FarmVille) a tutto schermo.
