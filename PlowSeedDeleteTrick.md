@@ -4,14 +4,14 @@
 Il trucco del "dissoda-semina-cancella" permette di aumentare i punti esperienza in modo estremamente conveniente, con un rapporto di guadagno pari ad 1 punto ogni 10 monete. E' il sistema più conveniente.
 
 Per usare questo strumento i passi da seguire sono i seguenti:
-* Impostare la larghezza (Width) e l'altezza (Height) dell'area dove agire. Per questa operazione è sufficiente un area di 1x1;
+* Impostare la larghezza ([Width](Definizioni#width-larghezza)) e l'altezza ([Height](Definizioni#height-altezza)) dell'area dove agire. Per questa operazione è sufficiente un area di 1x1;
 * Selezionare la pagina e la posizione dei semi di soia (o del seme che a minor costo fornisce maggiori punti esperienza);
 * Premere il pulsante Start.
 
 Da questo momento il processo si avvia in automatico dopo 5 secondi di inattività del mouse, per cui le operazioni che seguono possono essere eseguite con calma, purché il mouse venga tenuto in movimento.
-* Passare al browser con la pagina di FarmVille;
-* Avviare la visualizzazione a Schermo Intero;
-* Ridurre al minimo lo zoom;
+* Passare al browser con la pagina di [FarmVille](FarmVille);
+* Avviare la visualizzazione a [Schermo Intero](Definizioni#schermo-intero);
+* Ridurre al [minimo lo zoom](Definizioni#zoom-al-minimo);
 * Posizionarsi in un'area libera;
 
 ![Area Libera](https://github.com/Ohmnibus/farmville-trainer/blob/master/Farmville%20Trainer/FarmVille%20Trainer/Guida/startpos03.png?raw=true)
