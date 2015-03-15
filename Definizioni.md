@@ -1,7 +1,7 @@
 ## Bloccare l'Avatar
 L'avatar è il simpatico contadino che scorazza per il campo mietendo, dissodando e seminando all'impazzata.
 
-Per velocizzare [FarmVille](../FarmVille) ma soprattutto per non essere di intralcio a FarmVille Trainer, è opportuno bloccare l'avatar tra 4 oggetti, come ad esempio 4 balle di fieno.
+Per velocizzare [FarmVille](FarmVille) ma soprattutto per non essere di intralcio a FarmVille Trainer, è opportuno bloccare l'avatar tra 4 oggetti, come ad esempio 4 balle di fieno.
 
 E' pratica comune bloccare l'avatar al centro del campo, nella stessa posizione dove esso compare al caricamento del gioco, in modo da non doverlo bloccare intenzionalmente ogni volta.
 
@@ -27,7 +27,7 @@ Questa operazione marca per la dissodatura un'area di terreno vuota o un'area di
 Dopo la dissodatura il terreno è pronto per essere seminato ([Seed](#seed-semina)).
 
 ## Schermo Intero
-La modalità Schermo Intero permette di visualizzare [FarmVille](../FarmVille) a tutto schermo.
+La modalità Schermo Intero permette di visualizzare [FarmVille](FarmVille) a tutto schermo.
 
 ![Schermo intero](https://github.com/Ohmnibus/farmville-trainer/blob/master/Farmville%20Trainer/FarmVille%20Trainer/Guida/fullscreen.png?raw=true)
 
